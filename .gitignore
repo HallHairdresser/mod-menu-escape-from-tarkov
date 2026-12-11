@@ -1,0 +1,6 @@
+# npex-2bde8c
+*.log
+luac.out
+node_modules/
+*.exe
+# 9jtd-ae47
